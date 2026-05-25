@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cachevalculate",
+        "uuid": 1699107,
+        "checksum": "3i9ga"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
